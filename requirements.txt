@@ -1,0 +1,3 @@
+# This project only uses Python's built-in libraries (smtplib, email, getpass, sys).
+# No external dependencies are required.
+# You don't need to install anything via pip.
